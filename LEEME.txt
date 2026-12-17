@@ -1,0 +1,15 @@
+INVENTARIO CANTUTA GROUP - versión con datos en la nube
+========================================================
+Estructura:
+  public/index.html            -> la aplicación
+  netlify/functions/api.mjs    -> servidor (cuenta + datos compartidos)
+  netlify.toml, package.json   -> configuración de Netlify
+
+PASOS (resumen)
+1. Sube esta carpeta a un repositorio de GitHub (o usa Netlify CLI: "netlify deploy --prod").
+2. En Netlify: Add new site > Import an existing project > elige el repositorio > Deploy.
+   (No necesita variables de entorno ni base de datos externa.)
+3. Abre el link de tu sitio. La primera vez te pedirá CREAR usuario y contraseña.
+4. En el celular donde ya tenías datos: antes de empezar, en la app ANTIGUA ve a
+   Configuración > "Exportar respaldo JSON". En la app NUEVA: Configuración > "Restaurar respaldo".
+5. En los demás celulares abre el mismo link e inicia sesión con ese usuario y contraseña.
